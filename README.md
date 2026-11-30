@@ -21,7 +21,7 @@ GitHub 没有提供任何"按平台下载最新版"的稳定接口。
 单文件脚本，只用 Python 3.8+ 标准库，无第三方依赖：
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/YOU/ghbin/main/ghbin.py -o ~/.local/bin/ghbin
+curl -fsSL https://raw.githubusercontent.com/jiang114514s/ghbin/main/ghbin.py -o ~/.local/bin/ghbin
 chmod +x ~/.local/bin/ghbin
 ```
 
